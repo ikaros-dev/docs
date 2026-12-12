@@ -60,6 +60,10 @@ const sidebars = {
         "user-guide/settings",
         "user-guide/users",
         "user-guide/collections",
+        "user-guide/tags",
+        "user-guide/totp",
+        "user-guide/roles",
+        "user-guide/custom-routes",
         "user-guide/faq"
       ]
     },
@@ -93,6 +97,9 @@ const sidebars = {
         "plugins/plugin-openlist"
       ]
     },
+    "development-guide",
+    "testing-guide",
+    "plugin-development-guide",
     "about"
   ],
   

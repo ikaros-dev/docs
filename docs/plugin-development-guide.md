@@ -170,7 +170,7 @@ public class Bookmark {
 }
 ```
 
-具体参考：[自定义路由](./custom-routes)。
+具体参考：[自定义路由](./user-guide/custom-routes)。
 
 ### 配置表单
 
